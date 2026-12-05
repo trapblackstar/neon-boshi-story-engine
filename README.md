@@ -39,3 +39,7 @@ The CLI returns 0 on success, 1 for validation errors, and 2 for bad usage or un
 - [Contribution guide](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
 - [License scope](LICENSE)
+
+## Neon Boshi reader site
+
+Read the published chapters and listen to the available audiobooks on the [Neon Boshi reader site](https://neonboshi.netlify.app/).
