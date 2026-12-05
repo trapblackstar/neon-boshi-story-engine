@@ -1,0 +1,24 @@
+{
+  "characters": [
+    { "id": "mina", "name": "Mina Vale" },
+    { "id": "oren", "name": "Oren Pike" }
+  ],
+  "chapters": [
+    { "id": "night-shift", "order": 1, "title": "The Night Shift" },
+    { "id": "earlier-that-day", "order": 2, "title": "Earlier That Day" },
+    { "id": "first-bell", "order": 3, "title": "The First Bell" }
+  ],
+  "timeline": [
+    { "id": "hear-note", "tick": 10, "chapter": "night-shift", "characters": ["mina"], "summary": "Mina hears a second note behind the clocktower bell." },
+    { "id": "loan-key", "tick": 4, "chapter": "earlier-that-day", "characters": ["mina", "oren"], "summary": "Oren lends Mina the clocktower key." },
+    { "id": "find-reed", "tick": 12, "chapter": "first-bell", "characters": ["mina"], "summary": "Mina finds the hidden reed that produces the second note." }
+  ],
+  "foreshadowing": [
+    { "id": "second-note", "setup": "night-shift", "payoff": "first-bell", "summary": "The bell is producing two notes." },
+    { "id": "blue-envelope", "setup": "earlier-that-day", "summary": "Oren pockets an envelope stamped with a blue star." }
+  ],
+  "canon": [
+    { "id": "key-oren", "character": "oren", "key": "clocktower-key", "value": "held", "to": 3 },
+    { "id": "key-loaned", "character": "oren", "key": "clocktower-key", "value": "loaned", "from": 4 }
+  ]
+}
