@@ -1,0 +1,12 @@
+{
+  "name": "neon-boshi-story-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local continuity checker for long-form fiction",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "neon-boshi": "./bin/neon-boshi.js" },
+  "exports": "./src/engine.js",
+  "scripts": { "test": "node --test" },
+  "license": "SEE LICENSE IN LICENSE"
+}
